@@ -1,0 +1,11 @@
+.DS_Store
+data/
+data.zip
+runs/
+train/
+valid/
+data.yaml
+yolo*.pt
+*.pdf
+lsml-2026/
+helper.md
