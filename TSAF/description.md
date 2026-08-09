@@ -183,7 +183,7 @@ forecast_horizon = len(test)
 
 ## 🔧 Исправленные ошибки
 
-### Ошибка 1: Неправильный параметр в MSTL
+### Ошибка 1: Неп[removed for public release]ный параметр в MSTL
 **Проблема**: `seasonal_deg=1` не существует в MSTL
 **Решение**: Убран параметр, оставлены только `periods=[7, 365]`
 
@@ -191,7 +191,7 @@ forecast_horizon = len(test)
 **Проблема**: `reg` имеет 1461 строк, `regressors` - 1445 строк
 **Решение**: Используем срез `trend_reg.values[:len(regressors)]`
 
-### Ошибка 3: Неправильный assert в cell-90
+### Ошибка 3: Неп[removed for public release]ный assert в cell-90
 **Проблема**: Assert ожидал 1461 строку (полный календарь), но в данных 1445 (пропущены даты)
 **Решение**: Гибкая проверка `len(train) + len(test) == len(df_with_reg)`
 

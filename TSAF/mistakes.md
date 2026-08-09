@@ -2,7 +2,7 @@
 
 ## Критические ошибки
 
-### 1. Task 3.2.2 - Неправильная настройка сезонности Prophet (cell-111)
+### 1. Task 3.2.2 - Неп[removed for public release]ная настройка сезонности Prophet (cell-111)
 
 **Проблема**: В задании требовалось "additive weekly seasonality" и "multiplicative yearly seasonality", но текущая реализация использует `seasonality_mode='multiplicative'` для всех сезонностей.
 
@@ -92,7 +92,7 @@ sf = StatsForecast(
 
 **Текущий ответ**: Уравнение содержит ошибки в записи.
 
-**Правильное уравнение для ARIMA(2,1,0) с регрессором**:
+**П[removed for public release]ное уравнение для ARIMA(2,1,0) с регрессором**:
 ```
 (1 - φ₁B - φ₂B²)(1-B)y_t = c + β·COVID_t + ε_t
 

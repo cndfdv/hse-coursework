@@ -9,3 +9,12 @@ yolo*.pt
 *.pdf
 lsml-2026/
 helper.md
+/.DS_Store
+/.claude/
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.gif
+__pycache__/
+.ipynb_checkpoints/
